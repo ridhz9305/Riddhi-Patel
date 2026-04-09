@@ -1,7 +1,8 @@
 # Hi there, I'm Riddhi Patel 👋
 
 🎓 **BTech Information Technology** student at **Kwantlen Polytechnic University**, Surrey BC  
-💻 Passionate about software development, cloud technologies, and cybersecurity 
+💻 Passionate about software development, cloud technologies, and cybersecurity  
+
 ---
 
 ## 🛠️ Tech Stack
@@ -27,11 +28,11 @@
 
 ## 📂 Featured Projects
 
-### 🃏 [Java Card Game](https://github.com/Riddhi-Patel/java-card-game)
+### 🃏 [Java Card Game](https://github.com/Riddhi-Patel-sys/java-card-game)
 > A two-player GUI card game built with Java Swing — player vs computer, 5 rounds, score without busting 33.  
 > `Java` `Swing` `OOP` `Event-Driven` `Eclipse`
 
-### 🔐 [Ethical Hacking Lab](https://github.com/Riddhi-Patel/ethical-hacking-lab)
+### 🔐 [Ethical Hacking Lab](https://github.com/Riddhi-Patel-sys/ethical-hacking-lab)
 > Network penetration testing report on isolated VMs using Nmap, Nessus, enum4linux, and CVE research.  
 > `Kali Linux` `Nmap` `Nessus` `Cybersecurity` `Networking`
 
@@ -46,7 +47,7 @@
 
 ## 📊 GitHub Stats
 
-![Riddhi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Riddhi-Patel&show_icons=true&theme=tokyonight&hide_border=true)
+![Riddhi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Riddhi-Patel-sys&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
